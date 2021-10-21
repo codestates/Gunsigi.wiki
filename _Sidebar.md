@@ -2,7 +2,7 @@
 * Team
     * [Work_Log](https://github.com/codestates/Gunsigi/wiki/Work_Log)
     * [Team Rule](https://github.com/codestates/Gunsigi/wiki/Team-Rule)
-* 기획
+* Plan
     * [Requirements](https://github.com/codestates/Gunsigi/wiki/Requirements)
     * [Wireframe](https://github.com/codestates/Gunsigi/wiki/Wireframe)
     * [Prototype](https://github.com/codestates/Gunsigi/wiki/Prototype)
