@@ -5,7 +5,7 @@
 
 토글을 클릭해주세요!
 
-<img src='https://user-images.githubusercontent.com/61819703/136003978-9c57d57a-182c-4376-8932-3cff38ef8f13.png' width=200>
+<img src='https://cdn.discordapp.com/attachments/899279357212758055/900717396371836958/KakaoTalk_Photo_2021-10-21-21-09-10.png' width=200>
 
 <details>
 <summary>진수연</summary>
@@ -15,7 +15,7 @@
 </details
 >
 
-<img src='https://user-images.githubusercontent.com/61819703/136003978-9c57d57a-182c-4376-8932-3cff38ef8f13.png' width=200>
+<img src='https://cdn.discordapp.com/attachments/899279357212758055/900717398863269948/KakaoTalk_Photo_2021-10-21-21-09-15.png' width=200>
 
 <details>
 <summary>김설아</summary>
