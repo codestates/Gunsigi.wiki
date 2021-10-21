@@ -1,4 +1,27 @@
 API Specification
 
 
-> 인증 및 인가
+<details>
+<summary>인증 및 인가</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138269045-7ab4356c-dd9c-40bf-92cd-5b37473cc5b0.png" />
+</details>
+
+<details>
+<summary>회원정보</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138269604-bc40ea83-5893-4451-aa7e-fe4ef48bfe2e.png" />
+</details>
+
+<details>
+<summary>제품 조회 및 검색</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138269614-7e06d432-ca71-4b34-b0b9-a605441213e8.png" />
+</details>
+
+<details>
+<summary>리뷰</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138269669-426a06ca-4cae-4089-ab88-f9a3ffb01d57.png" />
+</details>
+
+<details>
+<summary>좋아요</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138269637-54bdeac5-6a74-4457-a359-9905cccfbbd6.png" />
+</details>
