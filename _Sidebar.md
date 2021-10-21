@@ -1,0 +1,13 @@
+* [Home](https://github.com/codestates/Gunsigi/wiki)
+* Team
+    * [Work_Log](https://github.com/codestates/Gunsigi/wiki/Work_Log)
+    * [Team Rule](https://github.com/codestates/Gunsigi/wiki/Team-Rule)
+* 기획
+    * [Requirements](https://github.com/codestates/Gunsigi/wiki/Requirements)
+    * [Wireframe](https://github.com/codestates/Gunsigi/wiki/Wireframe)
+    * [Prototype](https://github.com/codestates/Gunsigi/wiki/Prototype)
+    * [Final App Screen](https://github.com/codestates/Gunsigi/wiki/Final-App-Screen)    
+    * [DB Schema](https://github.com/codestates/Gunsigi/wiki/DB-Schema)
+    * [API Documents](https://github.com/codestates/Gunsigi/wiki/API-Documents)
+    * [Architecture diagram](https://github.com/codestates/Gunsigi/wiki/Stacks)
+    * [Flow Chart](https://github.com/codestates/Gunsigi/wiki/Flow-Chart)
