@@ -1,1 +1,2 @@
-prototype
+<img width="1388" alt="스크린샷 2021-10-21 오후 8 38 03" src="https://user-images.githubusercontent.com/81850352/138269569-bb278009-d1e3-4b97-b7ad-adb3e51bbe00.png">
+<img width="1323" alt="스크린샷 2021-10-21 오후 8 38 14" src="https://user-images.githubusercontent.com/81850352/138269577-deb124ea-e9ad-46bf-be7a-4415ce9dd477.png">
