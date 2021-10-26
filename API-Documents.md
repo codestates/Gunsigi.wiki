@@ -25,3 +25,8 @@ API Specification
 <summary>좋아요</summary>
 <img src="https://user-images.githubusercontent.com/16643184/138269637-54bdeac5-6a74-4457-a359-9905cccfbbd6.png" />
 </details>
+
+<details>
+<summary>리뷰 좋아요</summary>
+<img src="https://user-images.githubusercontent.com/16643184/138841806-b275b760-281f-4cdd-ac5a-8e4fe3583663.png" />
+</details>
