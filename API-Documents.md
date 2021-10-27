@@ -1,5 +1,7 @@
 API Specification
 
+[GitBook](https://hdy3405.gitbook.io/api/)
+
 
 <details>
 <summary>인증 및 인가</summary>
