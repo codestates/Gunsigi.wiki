@@ -29,8 +29,31 @@
 
 <details>
 <summary>김정훈</summary>
-<div markdown="1">       
-  Front-end
+<div markdown="1">
+<a href='https://github.com/hoony0802'><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/hoony0802-63a4ff.svg?&style=for-the-badge&logo=hoony0802&logoColor=white"/>
+</a>
+<br />      
+ 
+- **Position**: `Front-End`
+
+- **Stack**: `React`, `Redux`, `SCSS`
+- **Contributions**
+    - **Design**
+        - 마이페이지 디자인
+        - 회원 정보 수정 모달 디자인
+        - 회원 탈퇴 모달 디자인
+        - 리뷰 작성 모달 디자인
+        - 리뷰 삭제 모달 디자인
+        - 연결 에러 알림 모달 디자인
+        - 이메일 발송 알림 모달 디자인
+
+    - **Function**
+        - 회원 가입, 로그인, 로그아웃 기능 구현
+        - 마이페이지 내 북마크 기능 구현
+        - 회원 정보 수정, 회원 탈퇴 기능 구현
+        - 연결 에러 기능 구현
+        - 이메일 인증 기능 구현
+
 </div>
 </details>
 
