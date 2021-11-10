@@ -15,7 +15,7 @@
 </details
 >
 
-<img src='https://user-images.githubusercontent.com/68049183/141073380-5399d6fe-862c-4def-9fa6-3e89a775af8a.png' height=100>
+<img src='https://user-images.githubusercontent.com/68049183/141073380-5399d6fe-862c-4def-9fa6-3e89a775af8a.png' height=95>
 
 <details>
 <summary>김설아</summary>
@@ -25,7 +25,7 @@
 </details
 >
 
-<img src='https://user-images.githubusercontent.com/61819703/136006412-76e3faf1-1c2d-4b63-b502-813039d84fc1.png' height=100>
+<img src='https://user-images.githubusercontent.com/68049183/141073899-96462556-5b70-441c-8cd0-5556b9b405b1.png' height=100>
 
 <details>
 <summary>김정훈</summary>
