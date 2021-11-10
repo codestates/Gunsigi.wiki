@@ -4,6 +4,7 @@
     * [Team Rule](https://github.com/codestates/Gunsigi/wiki/Team-Rule)
 * Plan
     * [Requirements](https://github.com/codestates/Gunsigi/wiki/Requirements)
+    * [Stack](https://github.com/codestates/Gunsigi/wiki/Stacks)
     * [Wireframe](https://github.com/codestates/Gunsigi/wiki/Wireframe)
     * [Prototype](https://github.com/codestates/Gunsigi/wiki/Prototype)
     * [DB Schema](https://github.com/codestates/Gunsigi/wiki/DB-Schema)
