@@ -7,7 +7,8 @@ API Specification
 
 <details>
 <summary>인증 및 인가</summary>
-<img src="https://user-images.githubusercontent.com/16643184/138269045-7ab4356c-dd9c-40bf-92cd-5b37473cc5b0.png" />
+<img src="https://user-images.githubusercontent.com/16643184/141070282-e5978091-0451-4cd6-a0f9-1af612264b53.png" />
+
 </details>
 
 <details>
