@@ -15,7 +15,7 @@
 </details
 >
 
-<img src='https://cdn.discordapp.com/attachments/899279357212758055/900717398863269948/KakaoTalk_Photo_2021-10-21-21-09-15.png' height=100>
+<img src='https://user-images.githubusercontent.com/68049183/141073380-5399d6fe-862c-4def-9fa6-3e89a775af8a.png' height=100>
 
 <details>
 <summary>김설아</summary>
