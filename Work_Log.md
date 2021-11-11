@@ -67,13 +67,13 @@
 <br /> 
   <a href='https://github.com/seola25' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/seola25-63a4ff.svg?&style=for-the-badge&logo=seola25 &logoColor=white"/></a>
 
-- **Position**: `Front-End`
+- **Position**:  `Front-End`
 
-- **Stack**: `JavaScript`, `SCSS`, `React`, `Redux`
+- **Stack**:  `JavaScript`, `SCSS`, `React`, `Redux`
 - **Contributions**
 
  
-  - COMMON
+  - **COMMON**
  
     - SR 기획
     - 프로젝트 네이밍
@@ -83,9 +83,9 @@
     - 팀 노션 일정, 모임 기록
 
 
-  - FRONT-END
+  - **FRONT-END**
 
-    - 목업 구현
+    - **Mock-up**
       - 랜딩페이지 
       - 네브바
       - 푸터
@@ -94,7 +94,7 @@
       - 건식이 로딩 인디케이터
       - Not Found 페이지
   
-    - 기능 구현
+    - **Function**
 
       - 랜딩 페이지
         
