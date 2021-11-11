@@ -26,6 +26,8 @@
  
     - SR 기획
     - 전체 앱 디자인
+    - cloud craft 스택정리
+    - work flow 정리
 
   - **Mock-up** 
     - 제품 세부 정보 페이지 
