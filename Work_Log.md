@@ -196,13 +196,16 @@
 
     - **Functions**
         - Sequelize model 작성
-        - 
+        - Sequelize hook 작성
         - 인증기능 구현
         - 유저 API 기능구현
         - 제품 API 기능구현
         - 리뷰 API 기능구현
         - 북마크 API 기능구현
-        - 좋아요 API 기능구현 
+        - 좋아요 API 기능구현
+        - AWS 배포 
+        - Jenkins CI/CD 설정
+        - API 테스트 코드 작성
 
 </div>
 </details>
