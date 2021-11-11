@@ -19,11 +19,48 @@
 
 <details>
 <summary>김설아</summary>
-<div markdown="1">       
- ​Front-end
-</div>
-</details
->
+
+  - <img src="https://img.shields.io/badge/github-555555?style=for-the-badge&logo=github&logoColor=white" /><a href="https://github.com/seola25"><img src="https://img.shields.io/badge/seola25-171717?style=for-the-badge" /></a>
+
+- **Position**: `Front-End`
+
+- **Stack**: `Javascript`,`React`, `Redux`, `SCSS`
+- **Contributions**
+
+ 
+  - COMMON
+ 
+    - SR 기획
+    - 프로젝트 네이밍
+    - 건식이 로고 제작
+    - 전체 앱 디자인
+    - 아이콘, 이미지 리사이징 등 소스 정리
+    - 팀 노션 일정, 모임 기록
+
+
+  - FRONT-END
+  
+    - 랜딩페이지 목업 및 기능 구현
+      - 킥기능 소개
+      - 키워드, 카테고리별 검색
+    
+    - 검색페이지 기능 구현
+    
+      - 검색 기능
+      - 검색 조회순, 리뷰순 정렬 기능
+      - 검색 모달 추천키워드, 카테고리 기능
+      - 검색 식품 목록 무한스크롤
+      - 무한스크롤 로딩 스켈레톤 
+      - 식품 목록 반응형 설정
+      - 관심 식품 북마크 추가/삭제 기능
+      - 페이지 전환 시 검색 옵션 상태 유지
+    
+    - 비밀번호 재설정 페이지 목업 및 기능 구현
+    - Gunsigi 로딩 인디케이터 구현
+    - Not Found 페이지 구현
+    - 네비게이션 바, 푸터, 탑버튼 구현
+</details>
+
 
 <img src='https://user-images.githubusercontent.com/68049183/141073899-96462556-5b70-441c-8cd0-5556b9b405b1.png' height=100>
 
