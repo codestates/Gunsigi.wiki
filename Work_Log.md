@@ -62,8 +62,10 @@
 
 <details>
 <summary>김설아</summary>
+<div markdown="1">
 
-  - <img src="https://img.shields.io/badge/github-555555?style=for-the-badge&logo=github&logoColor=white" /><a href="https://github.com/seola25"><img src="https://img.shields.io/badge/seola25-171717?style=for-the-badge" /></a>
+<br /> 
+  <a href='https://github.com/seola25' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/seola25-63a4ff.svg?&style=for-the-badge&logo=seola25 &logoColor=white"/></a>
 
 - **Position**: `Front-End`
 
@@ -117,7 +119,7 @@
       - Gunsigi 로딩 인디케이터
       - Not Found 페이지 라우팅
       - 네비게이션 바, 푸터, 탑버튼 기능
- 
+ </div>
 </details>
 
 
