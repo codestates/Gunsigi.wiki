@@ -181,7 +181,8 @@
  
 - **Position**: `Back-End`
 
-- **Stack**: `NodeJS`, `Express`, `Sequelize`, `express-validator`, `crypto`, `sharp`, `Nodemailer`, `JWT`, `Redis`, `Mysql`, `Jenkins`, `Auto-scaling`, `Code-Deploy`, `CloudFront`
+- **Stack**: `NodeJS`, `Express`, `Sequelize`, `express-validator`, `crypto`, `sharp`, `Nodemailer`, `nginX`, `PM2`, `JWT`, `Redis`, `Mysql`, `node-scp`, `supertest`, `jest`, `aws-sdk`, `Python`
+- **Deploy**: `Route53`, `Certificate Manager`, `EC2`, `ELB`, `S3`, `CloudFront`, `AMI`, `Auto-scaling`, `CodeDeploy`, `IAM`, `CloudWatch`, `Jenkins`, `RDS`, `Cloud Cache`
 
 - **Contributions**
 
