@@ -169,10 +169,41 @@
 
 <img src='https://user-images.githubusercontent.com/83799934/136011920-918b2aa3-c297-4e07-9225-6860aa49c0f4.png' height=100>
 
-<details>
+<<details>
 <summary>허도영</summary>
 <div markdown="1">       
-  Back-end
+<br /> 
+<a href='https://github.com/iidd0101' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/iidd0101-63a4ff.svg?&style=for-the-badge&logo=iidd0101&logoColor=white"/>
+</a>
+<br />      
+ 
+- **Position**: `Back-End`
+
+- **Stack**: `NodeJS`, `Express`, `Sequelize`, `express-validator`, `crypto`, `sharp`, `Nodemailer`, `JWT`, `Redis`, `Mysql`, `Jenkins`, `Auto-scaling`, `Code-Deploy`, `CloudFront`
+
+- **Contributions**
+
+    - **COMMON**
+ 
+      - SR 기획
+      - 프로젝트 네이밍
+      - 건식이 로고 제작
+      - 전체 앱 디자인
+      - 아이콘, 이미지 리사이징 등 소스 정리
+      - 팀 노션 일정, 모임 기록
+      - DB스키마 작성
+      - API 문서 작성 
+
+    - **Functions**
+        - Sequelize model 작성
+        - 
+        - 인증기능 구현
+        - 유저 API 기능구현
+        - 제품 API 기능구현
+        - 리뷰 API 기능구현
+        - 북마크 API 기능구현
+        - 좋아요 API 기능구현 
+
 </div>
 </details>
 
