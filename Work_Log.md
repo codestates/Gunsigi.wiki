@@ -9,11 +9,43 @@
 
 <details>
 <summary>진수연</summary>
-<div markdown="1">       
- ​Team Leader / Front-end
-</div>
-</details
->
+<div markdown="1">
+
+ <br /> 
+<a href='https://github.com/Jin-suyeon' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/Jinsuyeon-63a4ff.svg?&style=for-the-badge&logo=Jin-suyeon&logoColor=white"/>
+</a>
+<br />      
+ 
+- **Position**: `Front-End`
+
+- **Stack**: `React`, `Redux`, `SCSS`, `Javascript`, `Html`
+- **Contributions** 
+- **Mock-up** 
+  - 제품 세부 정보 페이지 
+  - 로그인, 회원가입 모달 
+  - 비밀번호 재설정 모달
+  - 비밀번호 재설정 후 이메일 발송 알림 모달
+  - 서치 페이지
+  - 서치 모달
+  - 제품, 리뷰
+
+- **Function**
+
+  - 카카오톡으로 링크 발송
+  - 비밀번호 재설정 이메일 발송
+  - 제품 세부정보 페이지 리뷰 무한스크롤
+  - 제품 세부정보 페이지 제품 북마크
+  - 제품 세부정보 페이지 리뷰 필터링
+  - 제품 세부정보 페이지 중첩라우팅
+  - 리뷰 작성
+  - 리뷰 사진첨부
+  - 리뷰 좋아요
+  - 마이 페이지 리뷰 무한스크롤
+  - 리뷰 삭제
+
+  </div>
+  </details
+  >
 
 <img src='https://user-images.githubusercontent.com/68049183/141073380-5399d6fe-862c-4def-9fa6-3e89a775af8a.png' height=95>
 
