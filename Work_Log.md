@@ -188,26 +188,25 @@
     - **COMMON**
  
       - SR 기획
-      - 프로젝트 네이밍
-      - 건식이 로고 제작
-      - 전체 앱 디자인
-      - 아이콘, 이미지 리사이징 등 소스 정리
-      - 팀 노션 일정, 모임 기록
       - DB스키마 작성
       - API 문서 작성 
 
     - **Functions**
         - Sequelize model 작성
-        - Sequelize hook 작성
-        - 인증기능 구현
-        - 유저 API 기능구현
-        - 제품 API 기능구현
-        - 리뷰 API 기능구현
-        - 북마크 API 기능구현
-        - 좋아요 API 기능구현
-        - AWS 배포 
-        - Jenkins CI/CD 설정
-        - API 테스트 코드 작성
+        - Sequelize hooks 작성
+        - Jenkins CI/CD 환경 구축
+        - 테스트 서버 환경 구축
+        - AWS 배포 환경 구축
+        - 카카오,구글 소셜로그인
+        - JWT 인증 기능
+        - 회원가입 이메일 인증
+        - 비밀번호 찾기 이메일전송 기능   
+        - 유저 정보 (조회 수정 탈퇴) API 기능구현
+        - 제품 (조회 검색 필터링 정렬) API 기능구현
+        - 리뷰 (작성 삭제) API 기능구현
+        - 북마크 (작성 삭제) API 기능구현
+        - 좋아요 (작성 삭제) API 기능구현
+        - supertest, jest API 테스트 코드 작성
 
 </div>
 </details>
