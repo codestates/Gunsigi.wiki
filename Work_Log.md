@@ -18,7 +18,7 @@
  
 - **Position**: `Front-End`
 
-- **Stack**: `React`, `Redux`, `SCSS`, `Javascript`, `HTML`
+- **Stack**: `React`, `React-Redux`, `SCSS`, `Javascript`, `HTML`, `Axios`, `EsLint`, `Figma`
 - **Contributions** 
 
  
@@ -65,7 +65,7 @@
 
 - **Position**:  `Front-End`
 
-- **Stack**:  `JavaScript`, `SCSS`, `React`, `Redux`
+- **Stack**:   `React`, `React-Redux`, `SCSS`, `Javascript`, `HTML`, `Axios`, `EsLint`, `Figma`
 - **Contributions**
 
  
@@ -133,7 +133,7 @@
  
 - **Position**: `Front-End`
 
-- **Stack**: `React`, `Redux`, `SCSS`, `Javascript`, `HTML`
+- **Stack**:  `React`, `React-Redux`, `SCSS`, `Javascript`, `HTML`, `Axios`, `EsLint`, `Figma`
 - **Contributions**
 
     - **COMMON**
