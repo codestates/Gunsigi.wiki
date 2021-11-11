@@ -169,7 +169,7 @@
 
 <img src='https://user-images.githubusercontent.com/83799934/136011920-918b2aa3-c297-4e07-9225-6860aa49c0f4.png' height=100>
 
-<<details>
+<details>
 <summary>허도영</summary>
 <div markdown="1">       
 <br /> 
