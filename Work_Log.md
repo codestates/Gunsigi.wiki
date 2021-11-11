@@ -67,7 +67,7 @@
 
 - **Position**: `Front-End`
 
-- **Stack**: `Javascript`,`React`, `Redux`, `SCSS`
+- **Stack**: `JavaScript`, `SCSS`, `React`, `Redux`
 - **Contributions**
 
  
