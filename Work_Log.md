@@ -208,6 +208,7 @@
         - 북마크 (작성 삭제) API 기능구현
         - 좋아요 (작성 삭제) API 기능구현
         - supertest, jest API 테스트 코드 작성
+        - Redis 캐시기능 구현
 
 </div>
 </details>
