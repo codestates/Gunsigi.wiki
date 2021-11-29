@@ -130,7 +130,7 @@
 <div markdown="1">
 
 <br /> 
-<a href='https://github.com/hoony0802' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/hoony0802-63a4ff.svg?&style=for-the-badge&logo=hoony0802&logoColor=white"/>
+<a href='https://github.com/junghoonme' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/junghoonme-63a4ff.svg?&style=for-the-badge&logo=junghoonme&logoColor=white"/>
 </a>
 <br />      
  
