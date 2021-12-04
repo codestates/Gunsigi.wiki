@@ -64,7 +64,7 @@
 <div markdown="1">
 
 <br /> 
-  <a href='https://github.com/sarahsea' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/seola25-63a4ff.svg?&style=for-the-badge&logo=seola25 &logoColor=white"/></a>
+  <a href='https://github.com/sarahsea' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/sarahsea-63a4ff.svg?&style=for-the-badge&logo=sarahsea&logoColor=white"/></a>
 
 - **Position**:  `Front-End`
 
@@ -176,7 +176,7 @@
 <summary>허도영</summary>
 <div markdown="1">       
 <br /> 
-<a href='https://github.com/doldolma' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/iidd0101-63a4ff.svg?&style=for-the-badge&logo=iidd0101&logoColor=white"/>
+<a href='https://github.com/doldolma' target='_blank' ><img src="https://img.shields.io/badge/GitHub-1976d2.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/><img src="https://img.shields.io/badge/doldolma-63a4ff.svg?&style=for-the-badge&logo=doldolma&logoColor=white"/>
 </a>
 <br />      
  
